@@ -1,0 +1,366 @@
+{
+  "tema": 6,
+  "titulo": "Qué tipo de empresa me interesa",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "¿Capital mínimo SL?",
+      "opciones": {
+        "a": "Sin mínimo",
+        "b": "3.005,06 euros",
+        "c": "60.101,21 euros",
+        "d": "120.202 euros"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La SL requiere 3.005,06 euros."
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Responsabilidad limitada SL?",
+      "opciones": {
+        "a": "Responden todo patrimonio personal",
+        "b": "Solo hasta capital aportado",
+        "c": "No responden",
+        "d": "No pueden adquirir deudas"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Responden solo hasta su aportación."
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Mínimo socios SA?",
+      "opciones": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "5"
+      },
+      "respuesta_correcta": "a",
+      "explicacion": "Desde 1989 puede ser unipersonal."
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Capital mínimo SA?",
+      "opciones": {
+        "a": "3.005,06 euros",
+        "b": "30.050,6 euros",
+        "c": "60.101,21 euros",
+        "d": "Sin mínimo"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "La SA requiere 60.101,21 euros."
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Régimen tributario empresario individual?",
+      "opciones": {
+        "a": "Impuesto Sociedades",
+        "b": "IRPF",
+        "c": "Solo IVA",
+        "d": "Sin impuestos directos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Tributa por IRPF."
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Órganos SL?",
+      "opciones": {
+        "a": "Junta general y administrador(es)",
+        "b": "Asamblea y consejo",
+        "c": "Solo administrador",
+        "d": "Junta, admin y auditores obligatorios"
+      },
+      "respuesta_correcta": "a",
+      "explicacion": "Junta General y Administrador(es)."
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Requisito SLNE?",
+      "opciones": {
+        "a": "Mínimo 10 socios",
+        "b": "Constitución en 48 horas por telemática",
+        "c": "Sin capital mínimo",
+        "d": "Solo mayores 65 años"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Se constituye en 48 horas."
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Capital SLNE?",
+      "opciones": {
+        "a": "Mín 1000, Máx 50000",
+        "b": "Mín 3012, Máx 120202",
+        "c": "Sin límites",
+        "d": "Mín 60101,21, sin máximo"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "De 3012 a 120202 euros."
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Órganos SA?",
+      "opciones": {
+        "a": "Junta, admin y auditores",
+        "b": "Solo junta",
+        "c": "Consejo e interventores",
+        "d": "Solo asamblea"
+      },
+      "respuesta_correcta": "a",
+      "explicacion": "Junta General, Administradores, Auditores."
+    },
+    {
+      "id": 10,
+      "pregunta": "¿Qué son Sociedades Laborales?",
+      "opciones": {
+        "a": "Empresas donde trabajadores son propietarios",
+        "b": "Sociedades en bolsa",
+        "c": "SA o SL donde mayoría capital de trabajadores indefinidos",
+        "d": "Cooperativas"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Más del 51% capital de trabajadores indefinidos."
+    },
+    {
+      "id": 11,
+      "pregunta": "¿Mínimo Cooperativa Trabajo?",
+      "opciones": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "5"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Requiere mínimo 3 personas."
+    },
+    {
+      "id": 12,
+      "pregunta": "¿Voto Cooperativa?",
+      "opciones": {
+        "a": "Proporcional al capital",
+        "b": "Un socio un voto",
+        "c": "Solo administradores",
+        "d": "Junta directiva sin socios"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Un voto por socio."
+    },
+    {
+      "id": 13,
+      "pregunta": "¿Mínimo Comunidad Bienes?",
+      "opciones": {
+        "a": "1",
+        "b": "2",
+        "c": "3",
+        "d": "4"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Mínimo 2 comuneros."
+    },
+    {
+      "id": 14,
+      "pregunta": "¿Know How franquicia?",
+      "opciones": {
+        "a": "Marca registrada",
+        "b": "Saber hacer, modo gestionar negocio",
+        "c": "Contrato legal",
+        "d": "Canon inicial"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Es el saber hacer transferido."
+    },
+    {
+      "id": 15,
+      "pregunta": "¿Pagos franquiciado?",
+      "opciones": {
+        "a": "Solo canon inicial",
+        "b": "Canon, royalty y publicidad",
+        "c": "Cuota anual única",
+        "d": "Solo costes operativos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Tres pagos: entrada, royalty, publicidad."
+    },
+    {
+      "id": 16,
+      "pregunta": "¿Criterio forma jurídica?",
+      "opciones": {
+        "a": "Criterio fiscal único",
+        "b": "Número socios",
+        "c": "Análisis global todos criterios",
+        "d": "Oficinas disponibles"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Análisis riguroso de múltiples criterios."
+    },
+    {
+      "id": 17,
+      "pregunta": "¿Ventaja empresario individual?",
+      "opciones": {
+        "a": "Responsabilidad limitada",
+        "b": "Simplicidad y sin capital mínimo",
+        "c": "Múltiples socios",
+        "d": "Exención impuestos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Rápido, barato, sin capital."
+    },
+    {
+      "id": 18,
+      "pregunta": "¿Desventaja SA vs SL?",
+      "opciones": {
+        "a": "Mayor responsabilidad",
+        "b": "Capital 20 veces superior",
+        "c": "Mayor complejidad burocrática",
+        "d": "B y C correctas"
+      },
+      "respuesta_correcta": "d",
+      "explicacion": "Ambas desventajas son correctas."
+    },
+    {
+      "id": 19,
+      "pregunta": "¿Obligación beneficios Sociedades Laborales?",
+      "opciones": {
+        "a": "Repartir 100%",
+        "b": "Fondo reserva 10% beneficios netos",
+        "c": "Invertir todo expansión",
+        "d": "Sin obligación"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Obligación fondo especial 10%."
+    },
+    {
+      "id": 20,
+      "pregunta": "¿Franquicia vs forma jurídica?",
+      "opciones": {
+        "a": "No hay diferencia",
+        "b": "Franquicia es forma jurídica",
+        "c": "Franquicia es contrato comercial, no forma jurídica",
+        "d": "Franquicia responsabilidad ilimitada"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Franquicia es modelo negocio, no forma jurídica."
+    },
+    {
+      "id": 21,
+      "pregunta": "¿Ventaja empresario individual?",
+      "opciones": {
+        "a": "Responsabilidad limitada",
+        "b": "Tramitación rápida y barata",
+        "c": "Fácil financiación",
+        "d": "Exención impuestos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Tramitación rápida, barata, sin capital."
+    },
+    {
+      "id": 22,
+      "pregunta": "¿Ratio capital SA vs SL?",
+      "opciones": {
+        "a": "Doble",
+        "b": "Igual",
+        "c": "Aproximadamente 20 veces",
+        "d": "SL más que SA"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "SA 20 veces más que SL."
+    },
+    {
+      "id": 23,
+      "pregunta": "¿Forma jurídica máximo participantes?",
+      "opciones": {
+        "a": "Sociedad Limitada",
+        "b": "Sociedad Anónima",
+        "c": "SLNE",
+        "d": "Cooperativa"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "SA permite ilimitados accionistas."
+    },
+    {
+      "id": 24,
+      "pregunta": "¿Diferencia Sociedad Civil vs Comunidad?",
+      "opciones": {
+        "a": "No hay",
+        "b": "Civil tiene personalidad jurídica",
+        "c": "Comunidad necesita escribano",
+        "d": "Mismo con otro nombre"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Civil tiene personalidad jurídica propia."
+    },
+    {
+      "id": 25,
+      "pregunta": "¿Requisito Sociedad Laboral?",
+      "opciones": {
+        "a": "Más 10 trabajadores",
+        "b": "51% capital trabajadores indefinidos",
+        "c": "Pequeño tamaño",
+        "d": "Empresario joven"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Más del 51% de trabajadores indefinidos."
+    },
+    {
+      "id": 26,
+      "pregunta": "¿Elemento NO obligatorio franquicia?",
+      "opciones": {
+        "a": "Marca franquiciador",
+        "b": "Know How",
+        "c": "Royalty mensual",
+        "d": "Producto servicio"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Royalty puede negociarse."
+    },
+    {
+      "id": 27,
+      "pregunta": "¿Máximo socios SLNE?",
+      "opciones": {
+        "a": "2",
+        "b": "3",
+        "c": "5",
+        "d": "Ilimitado"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Máximo 5 socios."
+    },
+    {
+      "id": 28,
+      "pregunta": "¿Opción poco dinero y prisa?",
+      "opciones": {
+        "a": "Sociedad Anónima",
+        "b": "Empresario individual o SLNE",
+        "c": "Cooperativa",
+        "d": "Comunidad Bienes"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Individual sin capital, SLNE rápido."
+    },
+    {
+      "id": 29,
+      "pregunta": "¿Diferencia impuestos individual vs SL?",
+      "opciones": {
+        "a": "No hay",
+        "b": "Individual IRPF, SL Impuesto Sociedades",
+        "c": "Igual",
+        "d": "SL sin impuestos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Tributación diferente."
+    },
+    {
+      "id": 30,
+      "pregunta": "¿Votos en Cooperativa 20 socios?",
+      "opciones": {
+        "a": "Proporcionales capital",
+        "b": "Un voto cada uno",
+        "c": "Consejo rector decide",
+        "d": "Si trabaja en cooperativa"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Un voto por socio siempre."
+    }
+  ]
+}

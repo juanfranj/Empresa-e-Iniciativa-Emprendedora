@@ -1,0 +1,366 @@
+{
+  "tema": 5,
+  "titulo": "¿Será Rentable Mi Futuro Negocio?",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "El plan financiero se compone de tres partes principales. ¿Cuáles son?",
+      "opciones": {
+        "a": "Plan de compras, plan de ventas y balance",
+        "b": "Plan de tesorería, cuenta de resultados y balance previsional",
+        "c": "Estado de cambios, cuenta de pérdidas y patrimonio",
+        "d": "Balance inicial, balance de cierre y cuenta de resultados"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El plan financiero completo está formado por: (1) Plan de tesorería, (2) Cuenta de resultados, (3) Balance previsional"
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Cuál es el objetivo principal del plan de tesorería?",
+      "opciones": {
+        "a": "Conocer el beneficio anual de la empresa",
+        "b": "Prevenir si falta dinero en algún mes y planificar cómo conseguirlo",
+        "c": "Determinar la estructura de gastos fijos y variables",
+        "d": "Calcular las amortizaciones"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El plan de tesorería previene si va a haber falta de dinero en algún mes."
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Cuándo se anota una entrada en el plan de tesorería?",
+      "opciones": {
+        "a": "Cuando se realiza la venta",
+        "b": "Cuando realmente entra dinero en la empresa",
+        "c": "Cuando se emite la factura",
+        "d": "Cuando se realiza el pedido"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Las entradas se anotan cuando realmente se recibe dinero."
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Cuál es la fórmula correcta para calcular el saldo?",
+      "opciones": {
+        "a": "Saldo = Entradas / Salidas",
+        "b": "Saldo = Saldo anterior + Salidas - Entradas",
+        "c": "Saldo = Saldo anterior + Entradas - Salidas",
+        "d": "Saldo = Entradas - Gastos - Amortizaciones"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Saldo mes = Saldo anterior + Entradas - Salidas."
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Qué significa que el saldo sea negativo?",
+      "opciones": {
+        "a": "La empresa tiene beneficios",
+        "b": "La empresa tiene pérdidas",
+        "c": "Falta dinero y hay que buscar financiación",
+        "d": "La empresa está en quiebra"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Un saldo negativo indica falta de dinero."
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Qué es la cuenta de resultados?",
+      "opciones": {
+        "a": "Un documento que registra solo ingresos",
+        "b": "Un informe que indica beneficio o pérdida",
+        "c": "Un listado de activos y pasivos",
+        "d": "Un documento que muestra flujo de caja mensual"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La cuenta de resultados indica el beneficio o pérdida generado."
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Cuántos años para la cuenta de resultados?",
+      "opciones": {
+        "a": "Un año",
+        "b": "Dos años",
+        "c": "Los tres primeros años",
+        "d": "Cinco años"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Se recomienda para los tres primeros años."
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Cuál es el primer gasto especial?",
+      "opciones": {
+        "a": "Los intereses",
+        "b": "Las amortizaciones",
+        "c": "Los impuestos",
+        "d": "Los suministros"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Las amortizaciones es un gasto muy especial."
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Cuál es la estructura correcta?",
+      "opciones": {
+        "a": "Ingresos - Gastos = Resultado final",
+        "b": "Ingresos explotación - Gastos explotación = Resultado explotación",
+        "c": "Ventas - Compras = Beneficio bruto",
+        "d": "Ingresos financieros - Gastos financieros = Resultado neto"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La estructura incluye resultado de explotación, financiero e impuestos."
+    },
+    {
+      "id": 10,
+      "pregunta": "¿Qué indica resultado positivo pero financiero negativo?",
+      "opciones": {
+        "a": "La empresa está quebrando",
+        "b": "El negocio tiene potencial pero gastos financieros altos",
+        "c": "No hay ni beneficios ni pérdidas",
+        "d": "Es un mal signo"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El negocio marcha bien pero los intereses son altos."
+    },
+    {
+      "id": 11,
+      "pregunta": "¿Qué es el balance?",
+      "opciones": {
+        "a": "Un documento que solo registra ingresos",
+        "b": "La representación contable del patrimonio",
+        "c": "Un listado de todas las ventas",
+        "d": "El resultado económico del ejercicio"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El balance muestra activo, pasivo y patrimonio neto."
+    },
+    {
+      "id": 12,
+      "pregunta": "¿Cuál es la ecuación fundamental?",
+      "opciones": {
+        "a": "Activo = Pasivo",
+        "b": "Activo = Pasivo + Patrimonio neto",
+        "c": "Patrimonio neto = Pasivo",
+        "d": "Activo - Pasivo = Ingresos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "ACTIVO = PASIVO + PATRIMONIO NETO."
+    },
+    {
+      "id": 13,
+      "pregunta": "¿Cuál es la relación ideal?",
+      "opciones": {
+        "a": "100% fondos propios",
+        "b": "75% deudas y 25% fondos propios",
+        "c": "50% fondos propios y 50% deudas",
+        "d": "30% fondos propios y 70% deudas"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "La relación 50-50 es ideal."
+    },
+    {
+      "id": 14,
+      "pregunta": "¿Qué indica activo mayor que pasivo?",
+      "opciones": {
+        "a": "La empresa está en quiebra",
+        "b": "La empresa es solvente",
+        "c": "La empresa no tiene liquidez",
+        "d": "No tiene relación"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Si activo > pasivo, la empresa es solvente."
+    },
+    {
+      "id": 15,
+      "pregunta": "¿Proporción ideal de deudas?",
+      "opciones": {
+        "a": "50% a corto y 50% a largo",
+        "b": "75% a largo y 25% a corto",
+        "c": "100% a corto plazo",
+        "d": "90% a corto y 10% a largo"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Lo ideal es 75% a largo plazo y 25% a corto."
+    },
+    {
+      "id": 16,
+      "pregunta": "¿Qué es el punto muerto?",
+      "opciones": {
+        "a": "El beneficio máximo",
+        "b": "La cantidad mínima para cubrir costes",
+        "c": "El punto donde comienzan ganancias",
+        "d": "La diferencia entre ingresos y gastos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Es la cantidad mínima a vender para cubrir costes."
+    },
+    {
+      "id": 17,
+      "pregunta": "¿Fórmula del punto muerto?",
+      "opciones": {
+        "a": "PM = Precio / Coste variable",
+        "b": "PM = Costes fijos / (Precio - Coste variable por unidad)",
+        "c": "PM = Ingresos totales / Gastos totales",
+        "d": "PM = Beneficio total / Número de unidades"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "PM = Costes fijos / (Precio - Coste variable)."
+    },
+    {
+      "id": 18,
+      "pregunta": "¿Qué son costes fijos?",
+      "opciones": {
+        "a": "Gastos que dependen de cantidad producida",
+        "b": "Gastos que no dependen de cantidad producida",
+        "c": "Solo salarios",
+        "d": "Gastos de materias primas"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "No dependen de la cantidad producida."
+    },
+    {
+      "id": 19,
+      "pregunta": "¿Cuál es un coste variable?",
+      "opciones": {
+        "a": "Alquiler del local",
+        "b": "Amortización de maquinaria",
+        "c": "Materias primas",
+        "d": "Seguro de incendio"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Las materias primas dependen de producción."
+    },
+    {
+      "id": 20,
+      "pregunta": "¿Para qué sirve calcular punto muerto?",
+      "opciones": {
+        "a": "Para saber beneficio máximo",
+        "b": "Para conocer cantidad mínima y verificar viabilidad",
+        "c": "Para calcular impuestos",
+        "d": "Para determinar precio final"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Permite verificar si el proyecto es viable."
+    },
+    {
+      "id": 21,
+      "pregunta": "Si saldo inicial 5000, entradas 15000, salidas 18000, ¿saldo final?",
+      "opciones": {
+        "a": "2.000 euros",
+        "b": "-2.000 euros",
+        "c": "8.000 euros",
+        "d": "20.000 euros"
+      },
+      "respuesta_correcta": "a",
+      "explicacion": "Saldo = 5000 + 15000 - 18000 = 2000 euros."
+    },
+    {
+      "id": 22,
+      "pregunta": "Costes fijos 12000, precio 50, coste variable 30. ¿Punto muerto?",
+      "opciones": {
+        "a": "300 unidades",
+        "b": "400 unidades",
+        "c": "600 unidades",
+        "d": "240 unidades"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "PM = 12000 / (50 - 30) = 600 unidades."
+    },
+    {
+      "id": 23,
+      "pregunta": "¿Diferencia crucial entre cuenta resultados y tesorería?",
+      "opciones": {
+        "a": "No hay diferencia",
+        "b": "Resultados mira beneficios anuales; tesorería liquidez mensual",
+        "c": "Tesorería solo gastos fijos",
+        "d": "Resultados incluye amortizaciones"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Una es anual, otra mensual."
+    },
+    {
+      "id": 24,
+      "pregunta": "¿Qué es amortización?",
+      "opciones": {
+        "a": "Pagar deuda al banco",
+        "b": "Distribución coste bien duradero en años",
+        "c": "Descuento por pronto pago",
+        "d": "Pérdida por robo o accidente"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Distribuye el coste en los años de vida útil."
+    },
+    {
+      "id": 25,
+      "pregunta": "¿Diferencia activo corriente vs no corriente?",
+      "opciones": {
+        "a": "Tamaño físico",
+        "b": "Si convierte en dinero en menos o más de un año",
+        "c": "Valor monetario",
+        "d": "Si es propiedad o alquilado"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Corriente menos de un año, no corriente más."
+    },
+    {
+      "id": 26,
+      "pregunta": "¿Ratio que mide pago deudas corto plazo?",
+      "opciones": {
+        "a": "Endeudamiento",
+        "b": "Solvencia",
+        "c": "Liquidez",
+        "d": "Rentabilidad"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Ratio liquidez = Activo corriente / Pasivo corriente."
+    },
+    {
+      "id": 27,
+      "pregunta": "Activo 200000, Pasivo 80000, PN negativo. ¿Situación?",
+      "opciones": {
+        "a": "Situación normal",
+        "b": "Máxima solvencia",
+        "c": "Matemáticamente imposible",
+        "d": "Insolvencia"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "PN sería 120000 positivo, no negativo."
+    },
+    {
+      "id": 28,
+      "pregunta": "Tienda: costes fijos 3000, vende 200 a 50, coste variable 20. ¿Resultado?",
+      "opciones": {
+        "a": "Ganancia 3000",
+        "b": "Pérdida 1000",
+        "c": "Ganancia 6000",
+        "d": "Punto muerto"
+      },
+      "respuesta_correcta": "a",
+      "explicacion": "10000 - 4000 - 3000 = 3000 ganancia."
+    },
+    {
+      "id": 29,
+      "pregunta": "¿Concepto NO en estructura cuenta resultados?",
+      "opciones": {
+        "a": "Resultado explotación",
+        "b": "Gastos financieros",
+        "c": "Amortizaciones",
+        "d": "Aportación capital nuevos socios"
+      },
+      "respuesta_correcta": "d",
+      "explicacion": "La aportación es patrimonial, no de resultados."
+    },
+    {
+      "id": 30,
+      "pregunta": "Año1=-5000, Año2=8000, Año3=15000. ¿Conclusión?",
+      "opciones": {
+        "a": "Proyecto inviable",
+        "b": "Estacionalidad extrema",
+        "c": "Rentable a largo plazo con pérdida inicial",
+        "d": "Falla en largo plazo"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Total 3 años = 18000 positivo, viable."
+    }
+  ]
+}

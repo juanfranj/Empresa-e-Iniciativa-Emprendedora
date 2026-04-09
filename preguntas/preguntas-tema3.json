@@ -1,0 +1,366 @@
+{
+  "tema": 3,
+  "titulo": "El estudio de mercado",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "¿Qué es el mercado desde una óptica comercial?",
+      "opciones": {
+        "a": "El lugar físico donde se venden los productos",
+        "b": "El conjunto de compradores y vendedores de un producto o servicio",
+        "c": "La suma total de todos los productos disponibles",
+        "d": "La organización gubernamental que controla los precios"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El mercado es el conjunto de compradores reales y potenciales de un producto, es decir, de compradores y vendedores que realizan intercambios de bienes o servicios."
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Cuál es la fórmula para calcular la cuota de mercado?",
+      "opciones": {
+        "a": "Mercado potencial / Mercado actual × 100",
+        "b": "Mercado actual de una empresa × 100 / Mercado actual total",
+        "c": "Mercado actual total / Mercado actual de una empresa × 100",
+        "d": "(Mercado potencial - Mercado actual) / Mercado actual"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La cuota de mercado se calcula multiplicando el mercado actual de una empresa por 100 y dividiéndolo entre el mercado actual total. Es una forma de medir el éxito comercial."
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Cuál de los siguientes NO es un agente de la estructura del mercado?",
+      "opciones": {
+        "a": "Fabricantes",
+        "b": "Intermediarios",
+        "c": "Prescriptores",
+        "d": "Publicistas"
+      },
+      "respuesta_correcta": "d",
+      "explicacion": "Los agentes que actúan en la estructura del mercado son fabricantes, intermediarios, prescriptores y compradores. Los publicistas realizan comunicación pero no son agentes estructurales del mercado."
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Qué es la segmentación del mercado?",
+      "opciones": {
+        "a": "La división del producto en diferentes categorías",
+        "b": "La división del mercado en grupos de compradores con características similares",
+        "c": "El análisis de los competidores más cercanos",
+        "d": "La estrategia de precios más adecuada"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La segmentación de mercado consiste en dividir el mercado en grupos de compradores con características similares para poder dirigirse a ellos de forma más específica."
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Cuáles son los criterios principales para segmentar un mercado?",
+      "opciones": {
+        "a": "Solo geográficos y demográficos",
+        "b": "Geográficos, demográficos, personales, psicológicos y conductuales",
+        "c": "Solo psicológicos y conductuales",
+        "d": "Personales e industriales"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Existen varios criterios para segmentar el mercado: geográficos, demográficos, personales, familiares, psicológicos y conductuales."
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Cuál es la estrategia de segmentación más adecuada cuando se dispone de pocos recursos?",
+      "opciones": {
+        "a": "Diferenciada",
+        "b": "Indiferenciada",
+        "c": "Concentrada",
+        "d": "Distributiva"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "La estrategia concentrada es la más empleada cuando se dispone de pocos recursos. La empresa se queda con un segmento y acopla el producto a sus necesidades."
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Qué aspectos son fundamentales para conocer a nuestros clientes?",
+      "opciones": {
+        "a": "Solo el precio que están dispuestos a pagar",
+        "b": "Quién decide, quién compra, quién paga y quién consume",
+        "c": "Solo dónde viven y su edad",
+        "d": "Solo sus ingresos anuales"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Es fundamental conocer quién decide, quién compra, quién paga y quién consume, ya que muchas veces no es la misma persona."
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Cuál es la definición más correcta de competencia?",
+      "opciones": {
+        "a": "La venta de productos similares por el mismo precio",
+        "b": "La concurrencia en el mismo mercado de distintos oferentes de bienes o servicios",
+        "c": "El número de tiendas que venden el mismo producto",
+        "d": "La estrategia de publicidad más agresiva"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La competencia es la concurrencia en el mismo mercado de distintos oferentes de bienes o servicios. Es fundamental conocer quiénes son nuestros competidores para poder plantear una estrategia adecuada."
+    },
+    {
+      "id": 9,
+      "pregunta": "¿Cuál es la principal ventaja de las fuentes de información primarias?",
+      "opciones": {
+        "a": "Son muy económicas",
+        "b": "La información es actualizada y contrastada",
+        "c": "Los datos se obtienen directamente del investigador",
+        "d": "No requieren personal especializado"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Las fuentes primarias obtienen datos directamente por el propio investigador a través de encuestas, entrevistas y observación directa en puntos de venta."
+    },
+    {
+      "id": 10,
+      "pregunta": "¿Cuál de las siguientes NO es una fuente de información secundaria?",
+      "opciones": {
+        "a": "Instituto Nacional de Estadística (INE)",
+        "b": "Encuestas realizadas directamente a consumidores",
+        "c": "Informes de la banca comercial",
+        "d": "Estadísticas oficiales"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Las encuestas realizadas directamente son fuentes primarias. Las fuentes secundarias incluyen INE, bancos, estadísticas oficiales, cámaras de comercio, etc."
+    },
+    {
+      "id": 11,
+      "pregunta": "¿Qué es el marketing estratégico?",
+      "opciones": {
+        "a": "La publicidad en televisión y radio",
+        "b": "Conocer las necesidades actuales y futuras de los clientes e identificar oportunidades en el mercado",
+        "c": "El método de fijación de precios",
+        "d": "La distribución del producto al consumidor"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El marketing estratégico trata de conocer las necesidades actuales y futuras de nuestros clientes, localizar nuevos nichos de mercado e identificar oportunidades."
+    },
+    {
+      "id": 12,
+      "pregunta": "¿Cuáles son las cuatro variables del marketing mix?",
+      "opciones": {
+        "a": "Producto, Precio, Personal, Promoción",
+        "b": "Producto, Precio, Publicidad, Puntos de venta",
+        "c": "Producto, Precio, Promoción, Distribución",
+        "d": "Producto, Precio, Promoción, Presupuesto"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Las cuatro variables del marketing mix son conocidas como las 4P: Producto, Precio, Promoción y Place (Distribución en español)."
+    },
+    {
+      "id": 13,
+      "pregunta": "¿Qué es un producto básico?",
+      "opciones": {
+        "a": "El producto con el menor precio en el mercado",
+        "b": "La esencia del producto, la necesidad que espera satisfacer el consumidor",
+        "c": "El producto más vendido de la empresa",
+        "d": "El producto que requiere menor esfuerzo de promoción"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El producto básico es la esencia del producto, la necesidad que espera satisfacer el consumidor. Por ejemplo, cuando una persona compra un coche está comprando un medio de locomoción."
+    },
+    {
+      "id": 14,
+      "pregunta": "¿Cuál es la principal diferencia entre producto formal y producto ampliado?",
+      "opciones": {
+        "a": "El producto formal es más caro",
+        "b": "El producto formal tiene características tangibles, mientras que el ampliado añade ventajas adicionales",
+        "c": "El producto ampliado solo incluye servicios",
+        "d": "No hay diferencia entre ellos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El producto formal es el producto básico transformado en algo tangible con cualidades específicas. El producto ampliado añade ventajas asociadas como entrega a domicilio, servicio posventa, etc."
+    },
+    {
+      "id": 15,
+      "pregunta": "¿Cuál es el método de fijación de precios basado en la percepción del valor del producto?",
+      "opciones": {
+        "a": "Basado en los costes",
+        "b": "Basado en el comprador",
+        "c": "Basado en la competencia",
+        "d": "Basado en las ganancias"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El método basado en el comprador se toma como referencia la percepción que el comprador tiene del valor del producto."
+    },
+    {
+      "id": 16,
+      "pregunta": "¿Cuál es la característica principal de la fase de introducción en el ciclo de vida del producto?",
+      "opciones": {
+        "a": "Las ventas son máximas y hay mucha competencia",
+        "b": "Las ventas son bajas y requiere gran esfuerzo comercial",
+        "c": "Las ventas comienzan a elevarse considerablemente",
+        "d": "Las ventas comienzan a disminuir de forma rápida"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La introducción es una etapa difícil, de crecimiento lento de las ventas, que requiere un gran esfuerzo comercial de la empresa."
+    },
+    {
+      "id": 17,
+      "pregunta": "¿Qué son los canales de comunicación?",
+      "opciones": {
+        "a": "Los teléfonos de atención al cliente",
+        "b": "Los medios utilizados por una empresa para dar a conocer su producto",
+        "c": "Las tiendas donde se vende el producto",
+        "d": "Los departamentos de la empresa"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Los canales de comunicación son los medios utilizados por una empresa para dar a conocer su producto. Los principales son: publicidad, promoción de ventas, venta directa y relaciones públicas."
+    },
+    {
+      "id": 18,
+      "pregunta": "¿Cuál es la ventaja principal de la venta directa como canal de comunicación?",
+      "opciones": {
+        "a": "Es el método más económico",
+        "b": "Llega a muchos consumidores al mismo tiempo",
+        "c": "Es el instrumento más eficaz en la decisión de compra, aunque es costoso",
+        "d": "No requiere personal especializado"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Las ventas personales son el instrumento más eficaz en la decisión de compra, ya que permiten conocer las reacciones del consumidor y ajustar la actuación según las necesidades que muestre, aunque es el método más costoso."
+    },
+    {
+      "id": 19,
+      "pregunta": "¿Qué comprende la distribución del producto?",
+      "opciones": {
+        "a": "Solo la venta en tiendas",
+        "b": "Solo el transporte del producto",
+        "c": "Todas las tareas necesarias para hacerlo llegar hasta el consumidor",
+        "d": "Solo el almacenamiento"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "La distribución del producto comprende todas las tareas necesarias para hacerlo llegar hasta el consumidor, incluyendo transporte, almacenaje y puesta a disposición."
+    },
+    {
+      "id": 20,
+      "pregunta": "¿Cuál es uno de los factores principales a considerar a la hora de elegir un canal de distribución?",
+      "opciones": {
+        "a": "El color del producto",
+        "b": "Las características del producto (perecedero, frágil, voluminoso)",
+        "c": "El nombre del producto",
+        "d": "La edad del consumidor"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Al elegir un canal de distribución es fundamental considerar las características del producto (perecedero, frágil, voluminoso, etc.) y las características de la empresa (capacidad de inversión, recursos humanos, etc.)."
+    },
+    {
+      "id": 21,
+      "pregunta": "Según el libro, ¿cuál es la diferencia entre mercado potencial y mercado actual?",
+      "opciones": {
+        "a": "El mercado potencial es hipotético y el actual es real y medible",
+        "b": "El mercado potencial incluye todos los compradores posibles; el actual es el que la empresa ya tiene",
+        "c": "No existe diferencia, son sinónimos",
+        "d": "El mercado actual es más grande que el potencial"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El mercado potencial es el conjunto de todos los compradores posibles de un producto o servicio; el mercado actual es el que la empresa ya posee. La diferencia entre ambos representa la oportunidad de crecimiento."
+    },
+    {
+      "id": 22,
+      "pregunta": "¿Cuál es la principal ventaja de la estrategia de segmentación concentrada frente a la indiferenciada?",
+      "opciones": {
+        "a": "Llega a más clientes rápidamente",
+        "b": "Permite especializarse en un segmento específico, siendo más eficiente con recursos limitados",
+        "c": "Es más económica en publicidad",
+        "d": "No requiere conocimiento del mercado"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La estrategia concentrada permite que una empresa con recursos limitados se especialice en un segmento específico, adaptando producto y marketing a sus necesidades particulares, siendo más eficiente que intentar llegar a todo el mercado."
+    },
+    {
+      "id": 23,
+      "pregunta": "En el ciclo de vida del producto, ¿cuál es la característica principal de la fase de crecimiento?",
+      "opciones": {
+        "a": "Bajas ventas y alto esfuerzo comercial",
+        "b": "Las ventas comienzan a elevarse considerablemente y aparecen nuevos competidores",
+        "c": "Las ventas alcanzan su máximo y comienzan a estabilizarse",
+        "d": "Declive rápido de ventas y obsolescencia del producto"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "La fase de crecimiento se caracteriza por el incremento significativo de las ventas, aumento de la demanda, y entrada de nuevos competidores atraídos por el éxito del producto."
+    },
+    {
+      "id": 24,
+      "pregunta": "¿Cuál es un ejemplo de fuente de información secundaria para un estudio de mercado?",
+      "opciones": {
+        "a": "Encuesta directa a consumidores en puntos de venta",
+        "b": "Entrevista en profundidad con clientes potenciales",
+        "c": "Datos del Instituto Nacional de Estadística (INE) sobre tendencias de consumo",
+        "d": "Observación directa del comportamiento de compra"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Las fuentes secundarias son datos ya publicados por otras instituciones: INE, bancos, cámaras de comercio, informes sectoriales. No requieren recolección de datos nuevos, aunque tienen la limitación de ser menos específicos."
+    },
+    {
+      "id": 25,
+      "pregunta": "¿Por qué es importante conocer a los 'prescriptores' en el análisis del mercado?",
+      "opciones": {
+        "a": "Porque fijan los precios de los productos",
+        "b": "Porque influyen en la decisión de compra sin ser ni compradores ni consumidores finales",
+        "c": "Porque son los únicos que conocen el producto",
+        "d": "Porque controlan toda la distribución"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Los prescriptores son personas que recomiendan o aconsejan sobre la compra sin sercomprador ni consumidor (ej: un arquitecto prescribe materiales de construcción). Son importantes porque influyen decisivamente en las compras de otros."
+    },
+    {
+      "id": 26,
+      "pregunta": "El 'producto ampliado' en marketing incluye características como:",
+      "opciones": {
+        "a": "Solo las características físicas del producto",
+        "b": "Entrega a domicilio, servicio posventa, garantía, embalaje atractivo y facilidades de pago",
+        "c": "Solo el precio del producto",
+        "d": "Exclusivamente aspectos tecnológicos"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "El producto ampliado añade ventajas asociadas al producto formal: servicio de entrega, atención posventa, garantía extendida, embalaje de calidad, facilidades de pago, etc. Son estos extras los que muchas veces diferencian a empresas competidoras."
+    },
+    {
+      "id": 27,
+      "pregunta": "¿Cuál es el método de fijación de precios basado en los costes de producción más un margen de beneficio?",
+      "opciones": {
+        "a": "Método basado en el comprador",
+        "b": "Método basado en la competencia",
+        "c": "Método basado en los costes",
+        "d": "Método de penetración de mercado"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "El método basado en costes calcula el precio sumando al coste de producción un porcentaje de beneficio deseado. Es simple pero no considera la percepción del cliente ni la competencia."
+    },
+    {
+      "id": 28,
+      "pregunta": "¿Cuál de los siguientes NO es un canal de comunicación según el libro?",
+      "opciones": {
+        "a": "Publicidad",
+        "b": "Promoción de ventas",
+        "c": "Distribución física del producto",
+        "d": "Venta directa"
+      },
+      "respuesta_correcta": "c",
+      "explicacion": "Los canales de comunicación son: publicidad, promoción de ventas, venta directa y relaciones públicas. La distribución física es un canal de distribución, no de comunicación, aunque complementan la estrategia comercial."
+    },
+    {
+      "id": 29,
+      "pregunta": "En una decisión de compra familiar, ¿cuál es la importancia de identificar quién paga versus quién consume?",
+      "opciones": {
+        "a": "No tiene importancia, son la misma cosa",
+        "b": "Es crucial, pues sus necesidades y motivaciones pueden ser muy diferentes (ej: padre compra/paga, niño consume)",
+        "c": "Solo importa quién paga",
+        "d": "Solo importa quién consume"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "En muchas compras, especialmente en productos para menores, alimentos y cuidado personal, quien paga tiene diferentes motivaciones (precio, calidad, practicidad) que quien consume (sabor, atracción, satisfacción). Ambas perspectivas son clave en marketing."
+    },
+    {
+      "id": 30,
+      "pregunta": "¿Qué significa que una empresa tenga una 'cuota de mercado del 25%' en su sector?",
+      "opciones": {
+        "a": "Que vende solo 25 productos",
+        "b": "Que sus ventas representan la cuarta parte del mercado total del sector",
+        "c": "Que solo el 25% de sus clientes son leales",
+        "d": "Que su precio es 25% más bajo que la competencia"
+      },
+      "respuesta_correcta": "b",
+      "explicacion": "Una cuota de mercado del 25% significa que de cada 100 euros gastados en ese sector, 25 euros provienen de ventas de esa empresa. Es un indicador clave del posicionamiento competitivo."
+    }
+  ]
+}
